@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta Técnica - Asistente Virtual IA | LFG Solutions</title>
+    <meta name="description" content="Propuesta técnica para implementación de Asistente Virtual con IA, RAG y CRM Brevo. Solución escalable para automatización empresarial.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="https://page.gensparksite.com/v1/base64_upload/cad557955d42412bcf3bd151f01474c3" alt="LFG Logo" class="logo">
+                <span class="brand-name">LFG Solutions</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#propuesta">Propuesta</a></li>
+                <li><a href="#comparacion">Tecnologías</a></li>
+                <li><a href="#escalabilidad">Escalabilidad</a></li>
+                <li><a href="#precios">Inversión</a></li>
+                <li><a href="#contacto" class="btn-primary">Contactar</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge"><i class="fas fa-rocket"></i> Innovación Empresarial</span>
+                <h1 class="hero-title">
+                    Transforme su <span class="gradient-text">Atención al Cliente</span> con Inteligencia Artificial
+                </h1>
+                <p class="hero-subtitle">
+                    Solución escalable de Asistente Virtual con IA, RAG y CRM para automatizar, optimizar y multiplicar sus oportunidades de negocio
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">70-100</div>
+                        <div class="stat-label">Leads Actuales</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10x</div>
+                        <div class="stat-label">Potencial de Crecimiento</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Disponibilidad</div>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#propuesta" class="btn-large btn-primary">
+                        <i class="fas fa-file-alt"></i> Ver Propuesta Completa
+                    </a>
+                    <a href="#contacto" class="btn-large btn-secondary">
+                        <i class="fas fa-calendar-check"></i> Agendar Reunión
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>IA Avanzada</h3>
+                    <p>Procesamiento inteligente de consultas</p>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Análisis en Tiempo Real</h3>
+                    <p>Métricas y reportes detallados</p>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-arrows-alt"></i>
+                    <h3>100% Escalable</h3>
+                    <p>Crece con su negocio</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Presentación Personal -->
+    <section id="presentacion" class="presentation-section">
+        <div class="container">
+            <div class="presentation-card">
+                <div class="profile-image">
+                    <div class="avatar-placeholder">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <h2>Luis Fernando Gómez</h2>
+                    <p class="title">Ingeniero Electrónico | Desarrollador Full Stack</p>
+                    <p class="description">
+                        Especialista en automatización empresarial y soluciones de IA. Con experiencia en integración de sistemas complejos y desarrollo de soluciones escalables que impulsan el crecimiento de negocios modernos.
+                    </p>
+                    <div class="credentials">
+                        <span class="credential"><i class="fas fa-graduation-cap"></i> Ingeniería Electrónica</span>
+                        <span class="credential"><i class="fas fa-code"></i> Full Stack Development</span>
+                        <span class="credential"><i class="fas fa-brain"></i> IA & Automatización</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Propuesta de Valor -->
+    <section id="propuesta" class="value-proposition">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">NUESTRA PROPUESTA</span>
+                <h2 class="section-title">Más que un Asistente Virtual: <br>Su Plataforma de Crecimiento</h2>
+                <p class="section-description">
+                    No solo resolvemos su necesidad actual de gestionar 70-100 leads. Construimos la infraestructura completa para escalar su negocio hacia el futuro.
+                </p>
+            </div>
+
+            <div class="value-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Asistente Virtual Inteligente</h3>
+                    <p>Sistema de IA con RAG (Retrieval-Augmented Generation) que aprende de su negocio y responde consultas con precisión contextual.</p>
+                    <ul class="value-list">
+                        <li><i class="fas fa-check"></i> Respuestas naturales y contextuales</li>
+                        <li><i class="fas fa-check"></i> Cualificación automática de leads</li>
+                        <li><i class="fas fa-check"></i> Múltiples canales (Meta, WhatsApp)</li>
+                    </ul>
+                </div>
+
+                <div class="value-card featured">
+                    <div class="value-icon">
+                        <i class="fas fa-chart-network"></i>
+                    </div>
+                    <h3>Integración CRM Completa</h3>
+                    <p>Conexión total con Brevo CRM para gestión centralizada de todos sus contactos y oportunidades de negocio.</p>
+                    <ul class="value-list">
+                        <li><i class="fas fa-check"></i> Registro automático de leads</li>
+                        <li><i class="fas fa-check"></i> Segmentación inteligente</li>
+                        <li><i class="fas fa-check"></i> Campañas automatizadas</li>
+                    </ul>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-analytics"></i>
+                    </div>
+                    <h3>Inteligencia de Negocios</h3>
+                    <p>Reportes detallados y análisis predictivo para tomar decisiones informadas y vender más efectivamente.</p>
+                    <ul class="value-list">
+                        <li><i class="fas fa-check"></i> Dashboard en tiempo real</li>
+                        <li><i class="fas fa-check"></i> Métricas de conversión</li>
+                        <li><i class="fas fa-check"></i> Insights de comportamiento</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparación de Tecnologías -->
+    <section id="comparacion" class="tech-comparison">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">OPCIONES TECNOLÓGICAS</span>
+                <h2 class="section-title">Dos Caminos Hacia la Excelencia</h2>
+                <p class="section-description">
+                    Le presentamos dos plataformas líderes en automatización. Ambas ofrecen resultados excepcionales con diferentes ventajas según sus necesidades.
+                </p>
+            </div>
+
+            <div class="comparison-grid">
+                <!-- n8n Option -->
+                <div class="tech-card">
+                    <div class="tech-header">
+                        <h3>n8n</h3>
+                        <span class="tech-badge">Self-Hosted / Cloud</span>
+                    </div>
+                    <div class="tech-description">
+                        <p>Plataforma de código abierto con máximo control y flexibilidad. Ideal para empresas que buscan customización total.</p>
+                    </div>
+                    <div class="tech-features">
+                        <h4>Características Clave</h4>
+                        <ul>
+                            <li><i class="fas fa-star"></i> <strong>Control Total:</strong> Hosting propio o cloud</li>
+                            <li><i class="fas fa-star"></i> <strong>350+ Integraciones</strong> nativas</li>
+                            <li><i class="fas fa-star"></i> <strong>Workflows Complejos:</strong> Sin límites</li>
+                            <li><i class="fas fa-star"></i> <strong>Código Abierto:</strong> Comunidad activa</li>
+                            <li><i class="fas fa-star"></i> <strong>Personalización:</strong> Ilimitada</li>
+                        </ul>
+                    </div>
+                    <div class="tech-workflow">
+                        <h4>Flujo de Trabajo</h4>
+                        <div class="workflow-steps">
+                            <div class="workflow-step">
+                                <span class="step-number">1</span>
+                                <p>Facebook Leads Trigger</p>
+                            </div>
+                            <div class="workflow-arrow">→</div>
+                            <div class="workflow-step">
+                                <span class="step-number">2</span>
+                                <p>Registro en Brevo</p>
+                            </div>
+                            <div class="workflow-arrow">→</div>
+                            <div class="workflow-step">
+                                <span class="step-number">3</span>
+                                <p>Análisis IA RAG</p>
+                            </div>
+                            <div class="workflow-arrow">→</div>
+                            <div class="workflow-step">
+                                <span class="step-number">4</span>
+                                <p>Cualificación</p>
+                            </div>
+                            <div class="workflow-arrow">→</div>
+                            <div class="workflow-step">
+                                <span class="step-number">5</span>
+                                <p>Respuesta & Seguimiento</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tech-advantages">
+                        <h4>Ventajas</h4>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Mayor control de datos</li>
+                            <li><i class="fas fa-check-circle"></i> Escalabilidad ilimitada</li>
+                            <li><i class="fas fa-check-circle"></i> Costos predecibles a largo plazo</li>
+                            <li><i class="fas fa-check-circle"></i> Customización avanzada</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Latenode Option -->
+                <div class="tech-card recommended">
+                    <div class="recommended-badge">
+                        <i class="fas fa-crown"></i> Recomendado para MVP
+                    </div>
+                    <div class="tech-header">
+                        <h3>Latenode</h3>
+                        <span class="tech-badge">Managed Cloud</span>
+                    </div>
+                    <div class="tech-description">
+                        <p>Plataforma administrada con despliegue ultra-rápido. Perfecta para validar y escalar rápidamente.</p>
+                    </div>
+                    <div class="tech-features">
+                        <h4>Características Clave</h4>
+                        <ul>
+                            <li><i class="fas fa-star"></i> <strong>Deploy Inmediato:</strong> 0 configuración</li>
+                            <li><i class="fas fa-star"></i> <strong>IA Nativa:</strong> Módulos optimizados</li>
+                            <li><i class="fas fa-star"></i> <strong>Mantenimiento:</strong> Automático</li>
+                            <li><i class="fas fa-star"></i> <strong>Escalado:</strong> Gestionado por la plataforma</li>
+                            <li><i class="fas fa-star"></i> <strong>Tiempo al Mercado:</strong> Mínimo</li>
+                        </ul>
+                    </div>
+                    <div class="tech-workflow">
+                        <h4>Flujo de Trabajo</h4>
+                        <div class="workflow-steps">
+                            <div class="workflow-step">
+                                <span class="step-number">1</span>
+                                <p>Meta Lead Trigger</p>
+                            </div>
+                            <div class="workflow-arrow">→</div>
+                            <div class="workflow-step">
+                                <span class="step-number">2</span>
+                                <p>Brevo Contact Manager</p>
+                            </div>
+                            <div class="workflow-arrow">→</div>
+                            <div class="workflow-step">
+                                <span class="step-number">3</span>
+                                <p>AI Engine (RAG)</p>
+                            </div>
+                            <div class="workflow-arrow">→</div>
+                            <div class="workflow-step">
+                                <span class="step-number">4</span>
+                                <p>Lead Scoring</p>
+                            </div>
+                            <div class="workflow-arrow">→</div>
+                            <div class="workflow-step">
+                                <span class="step-number">5</span>
+                                <p>Automated Response</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tech-advantages">
+                        <h4>Ventajas</h4>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Implementación en días</li>
+                            <li><i class="fas fa-check-circle"></i> Cero mantenimiento técnico</li>
+                            <li><i class="fas fa-check-circle"></i> Soporte 24/7 incluido</li>
+                            <li><i class="fas fa-check-circle"></i> Actualizaciones automáticas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="comparison-note">
+                <i class="fas fa-info-circle"></i>
+                <p><strong>Nuestra Recomendación:</strong> Para un MVP y validación rápida, Latenode ofrece el mejor tiempo al mercado. Para control total y escalabilidad a largo plazo, n8n es la opción ideal. Podemos implementar ambas soluciones según sus prioridades.</p>
+            </div>
+
+            <!-- Tabla Comparativa de Costos -->
+            <div class="cost-comparison-table">
+                <h3>Comparación de Costos Totales</h3>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Concepto</th>
+                            <th>n8n</th>
+                            <th>Latenode</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Implementación Inicial</strong></td>
+                            <td>$1.235.500 COP</td>
+                            <td class="highlighted">$1.210.500 COP</td>
+                        </tr>
+                        <tr>
+                            <td>Plataforma (mensual)</td>
+                            <td>$100.000 COP</td>
+                            <td class="highlighted">$75.000 COP</td>
+                        </tr>
+                        <tr>
+                            <td>Soporte Técnico (mensual)</td>
+                            <td>$191.500 COP</td>
+                            <td>$191.500 COP</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td><strong>TOTAL Mensual</strong></td>
+                            <td><strong>$291.500 COP</strong></td>
+                            <td class="highlighted"><strong>$266.500 COP</strong></td>
+                        </tr>
+
+                    </tbody>
+                </table>
+                <p class="table-note">
+                    <i class="fas fa-lightbulb"></i> 
+                    <strong>Ahorro con Latenode:</strong> Implementación $25.000 COP más económica y ahorro mensual de $25.000 COP.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Escalabilidad -->
+    <section id="escalabilidad" class="scalability">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">VISIÓN FUTURA</span>
+                <h2 class="section-title">Construyendo su Futuro de Automatización</h2>
+                <p class="section-description">
+                    Esta no es solo una solución para hoy. Es la fundación de su infraestructura de automatización empresarial completa.
+                </p>
+            </div>
+
+            <div class="roadmap">
+                <div class="roadmap-item">
+                    <div class="roadmap-phase">Fase 1</div>
+                    <div class="roadmap-content">
+                        <h3><i class="fas fa-flag-checkered"></i> MVP - Semanas 1-2</h3>
+                        <p class="roadmap-subtitle">Funcionalidad Core</p>
+                        <ul>
+                            <li>Asistente Virtual con IA RAG</li>
+                            <li>Integración completa con Brevo CRM</li>
+                            <li>Captura automática de leads Meta</li>
+                            <li>Cualificación inteligente básica</li>
+                            <li>Dashboard de métricas inicial</li>
+                        </ul>
+                        <div class="roadmap-result">
+                            <strong>Resultado:</strong> Sistema operativo gestionando 70-100 leads/día
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-item">
+                    <div class="roadmap-phase">Fase 2</div>
+                    <div class="roadmap-content">
+                        <h3><i class="fas fa-rocket"></i> Expansión - Mes 2</h3>
+                        <p class="roadmap-subtitle">Multicanal & Optimización</p>
+                        <ul>
+                            <li>Integración WhatsApp Business API</li>
+                            <li>Sistema de email automatizado avanzado</li>
+                            <li>Campañas de nurturing personalizadas</li>
+                            <li>Análisis predictivo de conversión</li>
+                            <li>A/B Testing automatizado</li>
+                        </ul>
+                        <div class="roadmap-result">
+                            <strong>Resultado:</strong> Capacidad para 500+ leads/día en múltiples canales
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-item">
+                    <div class="roadmap-phase">Fase 3</div>
+                    <div class="roadmap-content">
+                        <h3><i class="fas fa-crown"></i> Automatización Total - Mes 3-4</h3>
+                        <p class="roadmap-subtitle">Ecosistema Completo</p>
+                        <ul>
+                            <li>CRM completo con pipeline visual</li>
+                            <li>Sistema de tickets y soporte</li>
+                            <li>Automatización de ventas end-to-end</li>
+                            <li>Integraciones con herramientas empresariales</li>
+                            <li>BI avanzado con predicciones de ML</li>
+                            <li>Sistema de retención de clientes</li>
+                        </ul>
+                        <div class="roadmap-result">
+                            <strong>Resultado:</strong> Plataforma empresarial completa, escalable a miles de leads
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-item future">
+                    <div class="roadmap-phase">Futuro</div>
+                    <div class="roadmap-content">
+                        <h3><i class="fas fa-infinity"></i> Innovación Continua</h3>
+                        <p class="roadmap-subtitle">Sin Límites</p>
+                        <ul>
+                            <li>Integraciones personalizadas adicionales</li>
+                            <li>Agentes de IA especializados por área</li>
+                            <li>Automatización de procesos internos</li>
+                            <li>Marketplace de integraciones</li>
+                            <li>API pública para ecosistema de partners</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scalability-comparison">
+                <h3>Comparativa de Capacidad</h3>
+                <div class="capacity-grid">
+                    <div class="capacity-card current">
+                        <h4>Situación Actual</h4>
+                        <div class="capacity-number">70-100</div>
+                        <p>Leads por día</p>
+                        <div class="capacity-limit">Gestión manual limitada</div>
+                    </div>
+                    <div class="capacity-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="capacity-card phase1">
+                        <h4>Fase 1 (MVP)</h4>
+                        <div class="capacity-number">500+</div>
+                        <p>Leads por día</p>
+                        <div class="capacity-limit">Automatización básica</div>
+                    </div>
+                    <div class="capacity-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="capacity-card phase3">
+                        <h4>Fase 3</h4>
+                        <div class="capacity-number">5,000+</div>
+                        <p>Leads por día</p>
+                        <div class="capacity-limit">Automatización total</div>
+                    </div>
+                    <div class="capacity-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="capacity-card unlimited">
+                        <h4>Escala Empresarial</h4>
+                        <div class="capacity-number">∞</div>
+                        <p>Sin límites</p>
+                        <div class="capacity-limit">Infraestructura escalable</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios & Soporte -->
+    <section id="beneficios" class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">MÁS ALLÁ DEL CÓDIGO</span>
+                <h2 class="section-title">Soporte e Inteligencia de Negocio Incluidos</h2>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Soporte Técnico Dedicado</h3>
+                    <p>Acompañamiento continuo para garantizar el éxito de su implementación y resolver cualquier incidencia.</p>
+                    <ul>
+                        <li>Respuesta en menos de 4 horas</li>
+                        <li>Actualizaciones y mejoras incluidas</li>
+                        <li>Capacitación a su equipo</li>
+                    </ul>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Reportes Detallados</h3>
+                    <p>Dashboard completo con métricas clave para entender el comportamiento de sus clientes y optimizar conversiones.</p>
+                    <ul>
+                        <li>KPIs en tiempo real</li>
+                        <li>Reportes personalizables</li>
+                        <li>Exportación de datos</li>
+                    </ul>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Insights Accionables</h3>
+                    <p>No solo datos, sino información precisa que le ayuda a tomar decisiones y vender más efectivamente.</p>
+                    <ul>
+                        <li>Patrones de comportamiento</li>
+                        <li>Predicción de conversión</li>
+                        <li>Recomendaciones de IA</li>
+                    </ul>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <h3>Gestión Inteligente</h3>
+                    <p>Información centralizada de cada cliente para personalizar cada interacción y maximizar resultados.</p>
+                    <ul>
+                        <li>Historial completo de interacciones</li>
+                        <li>Segmentación automática</li>
+                        <li>Perfiles de cliente enriquecidos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline de Implementación -->
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CRONOGRAMA</span>
+                <h2 class="section-title">De la Propuesta a la Producción en 2 Semanas</h2>
+                <p class="section-description">
+                    Timeline detallado de implementación - 55 horas de trabajo técnico distribuidas en 10 días hábiles
+                </p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="day">Días 1-2</span>
+                    </div>
+                    <div class="timeline-card">
+                        <h3><i class="fas fa-handshake"></i> Kick-off & Planificación</h3>
+                        <p class="hours">8 horas</p>
+                        <ul>
+                            <li>Reunión de alineación de objetivos</li>
+                            <li>Configuración de cuentas y accesos</li>
+                            <li>Definición de flujos de trabajo específicos</li>
+                            <li>Setup de ambiente de desarrollo</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="day">Días 3-5</span>
+                    </div>
+                    <div class="timeline-card">
+                        <h3><i class="fas fa-code"></i> Desarrollo Core</h3>
+                        <p class="hours">24 horas</p>
+                        <ul>
+                            <li>Configuración de workflows en n8n/Latenode</li>
+                            <li>Integración con Meta Leads</li>
+                            <li>Implementación de IA RAG</li>
+                            <li>Conexión con Brevo CRM</li>
+                            <li>Lógica de cualificación de leads</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="day">Días 6-7</span>
+                    </div>
+                    <div class="timeline-card">
+                        <h3><i class="fas fa-brain"></i> Optimización IA</h3>
+                        <p class="hours">10 horas</p>
+                        <ul>
+                            <li>Fine-tuning de prompts</li>
+                            <li>Entrenamiento con datos específicos</li>
+                            <li>Ajuste de respuestas contextuales</li>
+                            <li>Validación de precisión</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="day">Días 8-9</span>
+                    </div>
+                    <div class="timeline-card">
+                        <h3><i class="fas fa-vial"></i> Testing & QA</h3>
+                        <p class="hours">8 horas</p>
+                        <ul>
+                            <li>Pruebas end-to-end de workflows</li>
+                            <li>Validación de integraciones</li>
+                            <li>Testing de casos edge</li>
+                            <li>Corrección de bugs críticos</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="day">Día 10</span>
+                    </div>
+                    <div class="timeline-card">
+                        <h3><i class="fas fa-rocket"></i> Deploy & Capacitación</h3>
+                        <p class="hours">5 horas</p>
+                        <ul>
+                            <li>Despliegue a producción</li>
+                            <li>Configuración de monitoreo</li>
+                            <li>Capacitación a equipo</li>
+                            <li>Documentación entregada</li>
+                            <li>Go-live!</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-summary">
+                <div class="summary-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <strong>55 Horas</strong>
+                        <span>Trabajo técnico total</span>
+                    </div>
+                </div>
+                <div class="summary-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <div>
+                        <strong>10 Días Hábiles</strong>
+                        <span>Tiempo calendario (2 semanas)</span>
+                    </div>
+                </div>
+                <div class="summary-item">
+                    <i class="fas fa-check-double"></i>
+                    <div>
+                        <strong>MVP Funcional</strong>
+                        <span>Sistema completo operativo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inversión y Precios -->
+    <section id="precios" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">INVERSIÓN</span>
+                <h2 class="section-title">Propuesta de Inversión Flexible</h2>
+                <p class="section-description">
+                    Entendemos que cada negocio tiene su realidad. Hablemos para encontrar la mejor opción para ustedes.
+                </p>
+            </div>
+
+            <div class="pricing-cards">
+                <!-- n8n Pricing -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Implementación con n8n</h3>
+                        <p class="pricing-subtitle">Máximo control y flexibilidad</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price">1.235.500</span>
+                        <span class="period">COP</span>
+                    </div>
+                    <div class="pricing-breakdown">
+                        <h4>Incluye:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> 55 horas de desarrollo especializado</li>
+                            <li><i class="fas fa-check"></i> Setup completo de workflows</li>
+                            <li><i class="fas fa-check"></i> Integración IA RAG + Brevo</li>
+                            <li><i class="fas fa-check"></i> Documentación completa</li>
+                            <li><i class="fas fa-check"></i> Capacitación incluida</li>
+                            <li><i class="fas fa-check"></i> 30 días de soporte post-launch</li>
+                        </ul>
+                    </div>
+                    <div class="pricing-additional">
+                        <p><strong>Soporte y mantenimiento mensual:</strong></p>
+                        <ul>
+                            <li><strong>291.500 COP/mes</strong></li>
+                            <li>Incluye: Plataforma, soporte técnico, monitoreo y actualizaciones</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Latenode Pricing -->
+                <div class="pricing-card featured">
+                    <div class="recommended-label">
+                        <i class="fas fa-star"></i> Recomendado
+                    </div>
+                    <div class="pricing-header">
+                        <h3>Implementación con Latenode</h3>
+                        <p class="pricing-subtitle">Deploy ultra-rápido, mantenimiento cero</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price">1.210.500</span>
+                        <span class="period">COP</span>
+                    </div>
+                    <div class="pricing-breakdown">
+                        <h4>Incluye:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> 55 horas de desarrollo especializado</li>
+                            <li><i class="fas fa-check"></i> Setup en plataforma managed</li>
+                            <li><i class="fas fa-check"></i> IA nativa optimizada + Brevo</li>
+                            <li><i class="fas fa-check"></i> Documentación completa</li>
+                            <li><i class="fas fa-check"></i> Capacitación incluida</li>
+                            <li><i class="fas fa-check"></i> 30 días de soporte post-launch</li>
+                        </ul>
+                    </div>
+                    <div class="pricing-additional">
+                        <p><strong>Soporte y mantenimiento mensual:</strong></p>
+                        <ul>
+                            <li><strong>266.500 COP/mes</strong></li>
+                            <li>Incluye: Plataforma, soporte técnico, monitoreo y actualizaciones</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-note-box">
+                <div class="note-icon">
+                    <i class="fas fa-comments-dollar"></i>
+                </div>
+                <div class="note-content">
+                    <h3>Conversemos sobre su Presupuesto</h3>
+                    <p>
+                        El precio indicado (desde $1.210.500 COP) refleja el valor real del desarrollo y nuestra experiencia. 
+                        Sin embargo, <strong>reconocemos el gran potencial de escalabilidad de su negocio</strong> y 
+                        estamos abiertos a discutir opciones que se ajusten a su presupuesto actual.
+                    </p>
+                    <p>
+                        <strong>¿Cuál es el presupuesto que manejan para este proyecto?</strong> 
+                        Podemos explorar alternativas como:
+                    </p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Implementación por fases</li>
+                        <li><i class="fas fa-check"></i> Modelo de pago flexible</li>
+                        <li><i class="fas fa-check"></i> Partnership a largo plazo</li>
+                        <li><i class="fas fa-check"></i> Revenue share en futuras fases</li>
+                    </ul>
+                    <p class="note-cta">
+                        <strong>Hagamos que funcione para ambos.</strong> La relación a largo plazo y el éxito mutuo son más importantes que un solo proyecto.
+                    </p>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Llamado a la Acción -->
+    <section id="contacto" class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Listo para Transformar su Negocio?</h2>
+                <p>Hablemos de cómo podemos hacer realidad esta visión juntos</p>
+                <div class="cta-buttons">
+                    <a href="https://wa.me/573193431250" target="_blank" class="btn-cta whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        Contactar por WhatsApp
+                    </a>
+                </div>
+                <div class="cta-info">
+                    <p><strong>Luis Fernando Gómez</strong></p>
+                    <p>Ingeniero Electrónico | Desarrollador Full Stack</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="https://page.gensparksite.com/v1/base64_upload/cad557955d42412bcf3bd151f01474c3" alt="LFG Logo" class="footer-logo">
+                    <p>Soluciones de automatización e IA para empresas que quieren crecer</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Propuesta</h4>
+                    <ul>
+                        <li><a href="#propuesta">Propuesta de Valor</a></li>
+                        <li><a href="#comparacion">Tecnologías</a></li>
+                        <li><a href="#escalabilidad">Escalabilidad</a></li>
+                        <li><a href="#precios">Inversión</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><i class="fab fa-whatsapp"></i> +57 319-343-1250</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/573193431250" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 LFG Solutions. Todos los derechos reservados.</p>
+                <p>Propuesta Técnica - Asistente Virtual con IA</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

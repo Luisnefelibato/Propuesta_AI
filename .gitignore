@@ -1,0 +1,21 @@
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Documentos de trabajo (no se despliegan)
+docs/
+*.docx
+
+# Editores
+.vscode/
+.idea/
+*.sublime-*
+
+# Logs
+*.log
